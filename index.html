@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="en" class="sk-lock">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#3f0a04">
+  <meta name="description" content="Sasi Kadai - Chettinadu Special. Traditional Tamil dinner favourites in Madipakkam, Chennai and our food truck in Puzhuthivakkam.">
+  <title>Sasi Kadai | Chettinadu Special</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700;800&family=Noto+Serif+Tamil:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--brown:#3f0a04;--brown2:#2c0602;--maroon:#5e1812;--gold:#f4b927;--cream:#f8f0dc;--paper:#fffaf0;--ink:#27201b;--muted:#756a5d;--line:rgba(94,24,18,.16)}
+html{scroll-behavior:smooth}
+body{font-family:"Catamaran","Noto Sans Tamil",sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+
+/* ===== TOP STRIP + NAV ===== */
+.top-strip{background:var(--maroon);color:#fbe7b7;display:flex;justify-content:space-between;padding:8px 6%;font-size:12px;letter-spacing:.08em}
+.nav{height:82px;background:#fffaf1;display:flex;align-items:center;justify-content:space-between;padding:0 6%;position:sticky;top:0;z-index:50;box-shadow:0 5px 24px rgba(30,20,10,.08)}
+.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:45px;height:45px;border:2px solid var(--maroon);border-radius:50%;display:grid;place-items:center;color:var(--maroon);font-weight:800;position:relative}.brand-mark:after{content:"";position:absolute;inset:4px;border:1px solid var(--gold);border-radius:50%}.brand strong{display:block;font-size:20px;letter-spacing:.1em;color:var(--brown)}.brand small{display:block;font-size:9px;letter-spacing:.16em;color:var(--maroon);font-weight:700}
+.nav-links{display:flex;gap:30px;font-size:14px;font-weight:700}.nav-links a{position:relative}.nav-links a:after{content:"";position:absolute;left:0;bottom:-7px;width:0;height:2px;background:var(--gold);transition:.3s}.nav-links a:hover:after{width:100%}
+.nav-call{background:var(--brown);color:white;padding:11px 20px;border-radius:3px;font-weight:700}.menu-toggle{display:none;border:0;background:none;font-size:28px}
+.nav-actions{display:flex;align-items:center;gap:14px}
+.nav-order{display:flex;align-items:center;gap:8px;padding:5px 8px 5px 12px;border:1px solid #e6d9bd;border-radius:4px;background:#fff}
+.nav-order-label{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--maroon)}
+.nav-order a{display:flex;align-items:center;padding:2px 6px;border-radius:3px;transition:.25s}.nav-order a:hover{background:#f6efe0}
+.nav-order img{display:block;height:26px;width:auto}
+
+/* ===== HERO ===== */
+.hero{min-height:690px;background:var(--brown);color:#fff;position:relative;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;padding:70px 7%;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid rgba(244,185,39,.25);transform:rotate(45deg);pointer-events:none}.hero:before{left:-220px;top:-150px}.hero:after{right:-210px;bottom:-190px}
+.hero-pattern{position:absolute;inset:0;opacity:.09;background-image:radial-gradient(circle at 20px 20px,transparent 12px,#f4b927 13px,transparent 15px),radial-gradient(circle at 50px 50px,transparent 10px,#f4b927 11px,transparent 13px);background-size:70px 70px}
+.hero-content{position:relative;z-index:2;max-width:700px}
+.eyebrow,.kural{color:var(--gold);font-family:"Noto Sans Tamil",sans-serif;font-weight:700;letter-spacing:.04em}
+.eyebrow{font-size:14px;margin-bottom:15px}
+
+/* Shop name + stars on one line */
+.hero h1{
+  display:flex;flex-direction:row;align-items:center;justify-content:center;
+  width:100%;margin:0 0 10px;gap:18px;
+  white-space:nowrap;text-align:center;
+  font-family:"Noto Sans Tamil",sans-serif;
+  font-size:clamp(50px,7vw,94px);line-height:.95;
+  color:#f7c16b;text-shadow:4px 4px 0 #1c0301;
+}
+.hero h1 .star{display:inline-block;flex:0 0 auto;font-size:.35em;line-height:1;color:#f8c56c;margin:0 18px;vertical-align:middle}
+
+/* Slogan - top center */
+.hero .hero-content > .eyebrow{
+  position:absolute;top:-45px;left:50%;transform:translateX(-50%);
+  width:max-content;max-width:90%;margin:0;padding:6px 18px;
+  background:rgba(248,240,220,.18);border:1px solid rgba(244,185,39,.55);border-radius:3px;
+  color:var(--gold);text-align:center;white-space:nowrap;
+  box-shadow:0 5px 18px rgba(0,0,0,.18);z-index:1;
+}
+
+.hero-title{font-size:clamp(17px,2vw,25px);font-weight:800;letter-spacing:.15em}.hero-title span{color:var(--gold)}
+.hero-copy{font-family:"Noto Sans Tamil",sans-serif;font-size:18px;margin-top:25px;max-width:650px;color:#f9e8c3}.hero-copy.en{font-family:"Catamaran",sans-serif;font-size:16px;line-height:1.6;color:#ead8b4;margin-top:7px}
+.hero-actions{display:flex;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 23px;font-weight:800;border-radius:3px;transition:.25s;cursor:pointer}.btn:hover{transform:translateY(-2px)}.btn-gold{background:var(--gold);color:#2d2217}.btn-outline{border:1px solid #f4b927;color:#ffe0a0}.btn-whatsapp{background:#278a55;color:#fff}
+.hero-note{margin-top:25px;font-size:13px;color:#e6cfa6}
+.hero-food{position:relative;z-index:2;display:grid;place-items:center}.hero-food img{width:min(470px,90%);height:470px;object-fit:cover;border-radius:50%;border:9px solid #f4d18b;box-shadow:0 25px 70px rgba(0,0,0,.35);position:relative}.food-ring{position:absolute;width:520px;height:520px;border:1px solid rgba(244,185,39,.55);border-radius:50%}
+.floating-card{position:absolute;bottom:35px;right:1%;display:flex;align-items:center;gap:10px;background:#fff9e9;color:var(--ink);padding:12px 16px;border-left:4px solid var(--gold);box-shadow:0 15px 40px rgba(0,0,0,.2)}.floating-card span{font-size:26px}.floating-card b,.floating-card small{display:block}.floating-card small{color:var(--muted)}
+.marquee{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;background:var(--gold);color:#5a211f;padding:13px;font-family:"Noto Sans Tamil",sans-serif;font-weight:800}.marquee i{font-style:normal}
+
+/* ===== SECTIONS ===== */
+.section{padding:100px 7%}
+.section-heading{text-align:center;max-width:780px;margin:0 auto 48px}
+.section-heading h2,.story h2,.contact h2{font-size:clamp(38px,5vw,62px);line-height:1.05;margin-top:8px}
+.section-heading em,.story em,.contact em{font-family:Georgia,serif;color:var(--maroon);font-weight:400}
+.section-heading p{color:var(--muted);margin-top:15px;font-size:16px}
+
+/* ===== SIGNATURE ===== */
+.signature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;max-width:1100px;margin:auto auto 50px}
+.signature-card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;padding:32px;min-height:285px;position:relative;box-shadow:0 5px 15px rgba(0,0,0,.1)}
+.signature-card.featured{background:var(--maroon);color:white;transform:translateY(-12px)}
+.signature-card .icon{font-size:42px}
+.signature-card>span{position:absolute;right:25px;top:25px;color:var(--gold);font-weight:800}
+.signature-card img{width:100%;height:250px;object-fit:cover}
+.signature-card h3{font-size:25px;margin-top:20px;padding:15px 20px 5px}
+.signature-card p{margin-top:9px;line-height:1.6;color:#666;padding:0 20px 20px}
+.signature-card.featured p{color:#f1d8c2}
+
+/* ===== STORY ===== */
+.story{background:#f0e2c3;display:grid;grid-template-columns:1fr 1fr;min-height:620px}
+.story-image{min-height:520px;position:relative;overflow:hidden}.story-image img{width:100%;height:100%;object-fit:cover;filter:saturate(.85)}.story-image:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(63,10,4,.08),rgba(94,24,18,.35))}
+.seal{position:absolute;z-index:2;right:30px;bottom:30px;width:95px;height:95px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;text-align:center;color:#fff;background:rgba(94,24,18,.8);font-family:"Noto Sans Tamil";font-weight:800}
+.story-copy{padding:90px 9%;display:flex;flex-direction:column;justify-content:center}.story-copy h2{font-size:clamp(38px,4vw,58px);margin:12px 0 20px;line-height:1.05}.story-copy p{max-width:560px;color:#5f554b;line-height:1.75}.story-copy .tamil{font-family:"Noto Sans Tamil";margin-top:12px}
+.text-link{margin-top:30px;color:var(--maroon);font-weight:800}.text-link span{color:var(--gold);font-size:22px}
+
+/* ===== MENU ===== */
+.menu-section{background:#fffaf0}
+.menu-tabs{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:0 auto 38px}
+.tab,.menu-photo-button{background:transparent;border:1px solid var(--line);padding:9px 17px;color:var(--maroon);font:700 14px "Catamaran";cursor:pointer;border-radius:99px}
+.menu-photo-button{transition:.25s}
+.tab.active,.tab:hover,.menu-photo-button:hover{background:var(--maroon);color:white}
+.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1200px;margin:auto}
+.menu-card{background:#fff;border:1px solid var(--line);overflow:hidden;transition:.25s}.menu-card:hover{transform:translateY(-6px);box-shadow:0 15px 35px rgba(60,35,10,.12)}
+.menu-photo{height:210px;overflow:hidden}.menu-photo img{width:100%;height:100%;object-fit:cover;transition:.4s}.menu-card:hover .menu-photo img{transform:scale(1.05)}
+.menu-body{padding:20px}.menu-body>span{font-size:10px;letter-spacing:.15em;color:var(--maroon);font-weight:800}.menu-body h3{font-size:21px;margin:3px 0}.menu-body p{font-size:13px;color:var(--muted);line-height:1.45;min-height:39px}.menu-body b{display:block;margin-top:12px;color:var(--maroon)}
+.menu-disclaimer{text-align:center;color:#9a8d7e;font-size:12px;margin-top:25px}
+
+/* ===== LOCATIONS ===== */
+.locations{background:var(--brown);padding:100px 7%;color:white;position:relative;overflow:hidden}
+.locations:before{content:"";position:absolute;inset:0;opacity:.08;background-image:linear-gradient(45deg,transparent 48%,#f4b927 49%,transparent 51%),linear-gradient(-45deg,transparent 48%,#f4b927 49%,transparent 51%);background-size:35px 35px}
+.section-heading.light{position:relative}.section-heading.light p,.section-heading.light h2{color:white}.section-heading.light em{color:var(--gold)}
+.location-grid{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px;max-width:1400px;margin:auto}
+@media(max-width:1000px){.location-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.location-card{background:#fff9e9;color:var(--ink);padding:40px;min-height:390px;position:relative;border-top:5px solid var(--gold)}.location-card.truck{background:#f0e2c3}
+.location-number{position:absolute;right:25px;top:20px;color:#c7b89f;font-size:48px;font-weight:800}.pin{font-size:34px}
+.location-card>span{font-size:10px;color:var(--maroon);font-weight:800;letter-spacing:.16em}.location-card h3{font-size:35px;margin:3px 0}.location-card p{color:var(--muted);line-height:1.6}
+.hours{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:15px 0;margin:22px 0;display:flex;flex-direction:column}.hours b{font-size:10px;letter-spacing:.13em;color:var(--maroon)}.hours strong{font-size:17px}
+.location-card>a{display:inline-block;margin-top:20px;padding:11px 20px;border:1px solid var(--maroon);color:var(--maroon);text-decoration:none;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;transition:all .3s ease}
+.location-card>a:hover{background:var(--maroon);color:#fff;transform:translateY(-2px)}
+.location-phone{display:block;margin-top:18px;margin-bottom:12px;color:var(--brown)!important;font-size:16px;font-weight:800;letter-spacing:.04em;text-decoration:none;transition:.25s ease}
+.location-phone:hover{color:var(--maroon)!important;transform:translateX(3px)}
+.directions-btn{display:inline-block!important;margin-top:0!important;padding:11px 20px;border:1px solid var(--maroon);color:var(--maroon)!important;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;transition:all .3s ease}
+.directions-btn:hover{background:var(--maroon);color:#fff!important;transform:translateY(-2px)}
+
+/* ===== CONTACT + FOOTER ===== */
+.contact{background:var(--maroon);color:white;text-align:center;padding:95px 7%;position:relative}.contact:before{content:"";position:absolute;inset:18px;border:1px solid rgba(244,185,39,.25);pointer-events:none}.contact-inner{position:relative}.contact h2{margin:12px 0}.contact h2 em{color:var(--gold)}.contact p{color:#efd5c7}.contact-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:28px}
+footer{background:#220401;color:#e2cfae}.footer-pattern{height:13px;background:var(--gold);opacity:.9}
+.footer-main{padding:45px 7%;display:grid;grid-template-columns:2fr 1fr 1fr auto;align-items:center;gap:30px}.footer-main p{font-family:"Noto Sans Tamil";font-size:13px;line-height:1.6}.footer-hours{color:#f4b927}
+.footer-social{display:flex;gap:10px}.footer-social a{border:1px solid #7a4a38;padding:8px 13px;font-weight:700}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding:15px 7%;display:flex;justify-content:space-between;font-size:11px;color:#b79a7c}
+
+/* ===== MENU CARD FULLSCREEN VIEWER (.menu-viewer) ===== */
+.menu-viewer{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.92);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;pointer-events:none;transition:.3s ease;padding:30px}
+.menu-viewer.open{opacity:1;visibility:visible;pointer-events:auto}
+.menu-viewer-content{position:relative;height:calc(100vh - 60px);max-width:90vw;display:flex;align-items:center;justify-content:center}
+.menu-viewer-content img{border:3px solid #f4b927;box-shadow:0 20px 80px rgba(0,0,0,.6);transition:opacity .25s ease}
+.menu-viewer img{width:auto!important;height:auto!important;max-width:95vw!important;max-height:90vh!important;object-fit:contain!important;display:block}
+.menu-viewer-close{position:absolute;top:20px;right:25px;width:48px;height:48px;border:1px solid #f4b927;border-radius:50%;background:#3f0a04;color:#f5c56b;font-size:32px;line-height:1;cursor:pointer;z-index:10;transition:.25s}
+.menu-viewer-close:hover,.menu-arrow:hover{background:#f4b927;color:#3f0a04}
+.menu-arrow{position:absolute;width:55px;height:55px;border:1px solid #f4b927;border-radius:50%;background:#3f0a04;color:#f5c56b;font-size:45px;line-height:40px;cursor:pointer;z-index:10;transition:.25s}
+.menu-prev{left:20px}.menu-next{right:20px}
+.menu-page-number{position:absolute;bottom:-25px;left:50%;transform:translateX(-50%);background:#5e1812;color:#f5c56b;padding:5px 15px;font-size:12px;font-weight:800;letter-spacing:.15em;white-space:nowrap}
+.menu-viewer .close-menu{position:absolute;top:20px;right:30px;width:45px;height:45px;border:1px solid #f4b927;border-radius:50%;background:#5e1812;color:white;font-size:28px;cursor:pointer;z-index:10000}
+
+/* ===== MENU CARD POPUP (.menu-modal) ===== */
+.menu-modal{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:9999;display:none;align-items:center;justify-content:center;padding:25px}
+.menu-modal.open{display:flex}
+.menu-full-image{max-width:95vw;max-height:92vh;width:auto;height:auto;object-fit:contain;border:3px solid #f4b927;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.menu-close{position:absolute;top:20px;right:30px;width:45px;height:45px;border:none;border-radius:50%;background:#f4b927;color:#3f0a04;font-size:32px;line-height:40px;cursor:pointer;z-index:10000}
+
+/* ===== MENU CARD POPUP (.menu-card-popup) ===== */
+.menu-card-popup{position:fixed;inset:0;z-index:99999;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;padding:30px}
+.menu-card-popup.active{display:flex}
+.menu-card-image{display:block;max-width:92vw;max-height:92vh;width:auto;height:auto;object-fit:contain;border:3px solid var(--gold);box-shadow:0 20px 80px rgba(0,0,0,.7)}
+.menu-card-close{position:fixed;top:20px;right:25px;width:48px;height:48px;border:none;border-radius:50%;background:var(--gold);color:var(--brown);font-size:34px;font-weight:700;line-height:48px;cursor:pointer;z-index:100000}
+.menu-card-close:hover{transform:scale(1.08)}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1000px){.menu-grid{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr;min-height:auto;padding-top:75px;padding-bottom:90px}.hero-food{margin-top:50px}.hero-food img{width:380px;height:380px}.food-ring{width:420px;height:420px}.story{grid-template-columns:1fr}.story-image{min-height:430px}.footer-main{grid-template-columns:1fr 1fr}}
+
+@media(max-width:720px){
+  .top-strip{font-size:10px;padding:7px 4%;gap:10px}.top-strip span:last-child{display:none}
+  .nav{height:70px;padding:0 5%}.nav-actions{display:none}.menu-toggle{display:block;color:var(--brown)}
+  .nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:#fffaf1;flex-direction:column;padding:20px 7%;gap:17px;box-shadow:0 12px 20px rgba(0,0,0,.08)}.nav-links.open{display:flex}
+  .hero{padding:60px 6%}.hero-food img{width:290px;height:290px}.food-ring{width:325px;height:325px}
+  .floating-card{right:0;bottom:5px;transform:scale(.85);transform-origin:right bottom}
+  .section{padding:75px 6%}
+  .location-grid{grid-template-columns:1fr}
+  .signature-card.featured{transform:none}
+  .menu-grid{grid-template-columns:1fr}.menu-tabs{justify-content:flex-start}
+  .story-copy{padding:65px 7%}.story-image{min-height:330px}
+  .locations{padding:75px 6%}.location-card{padding:30px}
+  .contact{padding:75px 6%}.contact-actions{flex-direction:column;align-items:stretch}
+  .footer-main{grid-template-columns:1fr;padding:40px 6%}.footer-bottom{padding:15px 6%;flex-direction:column;gap:5px}
+  .brand strong{font-size:17px}
+  .hero .hero-content > .eyebrow{font-size:13px}
+  .hero h1{font-size:50px}
+  .hero h1 .star{font-size:.30em;margin:0 10px}
+}
+
+@media(max-width:700px){
+  .menu-viewer{padding:15px}
+  .menu-viewer-content{width:100%;height:auto;max-width:100%}
+  .menu-viewer img{max-width:96vw!important;max-height:85vh!important}
+  .menu-arrow{width:42px;height:42px;font-size:34px;line-height:30px}
+  .menu-prev{left:8px}.menu-next{right:8px}
+  .menu-viewer-close{top:12px;right:12px;width:42px;height:42px;font-size:28px}
+  .menu-page-number{bottom:-25px}
+  .menu-viewer .close-menu{top:12px;right:15px}
+  .menu-modal{padding:15px}
+  .menu-full-image{max-width:96vw;max-height:88vh}
+  .menu-close{top:12px;right:15px}
+}
+
+/* ===== SWIGGY / ZOMATO LOGOS ===== */
+.hero-delivery{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}
+.hero-delivery-label{font-size:12px;color:#e6cfa6}
+.delivery-logo{display:block;height:30px;width:auto}
+.btn-delivery{background:#fff;padding:8px 20px}
+.btn-delivery img{display:block;height:44px;width:auto}
+.no-link{pointer-events:none;cursor:default}
+
+/* ===== INTRO LOADING SCREEN ===== */
+html.sk-lock,html.sk-lock body{overflow:hidden!important;height:100%}
+#skLoader{--k:clamp(240px,48vmin,420px);position:fixed;inset:0;z-index:2147483000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(10px,2.4vh,20px);padding:16px;text-align:center;overflow:hidden;background:radial-gradient(ellipse 60% 46% at 50% 54%,rgba(244,185,39,.20) 0%,rgba(244,185,39,0) 72%),radial-gradient(circle at 50% 42%,#5c1508 0%,#3f0a04 55%,#220401 100%);transition:opacity .5s ease,visibility .5s ease;touch-action:none;overscroll-behavior:contain;user-select:none;-webkit-user-select:none}
+#skLoader.done{opacity:0;visibility:hidden;pointer-events:none}
+.skl-kolam{position:absolute;width:var(--k);height:var(--k);pointer-events:none;opacity:.62}
+.skl-kolam.tl{left:calc(var(--k)*-.30);top:calc(var(--k)*-.30)}
+.skl-kolam.br{right:calc(var(--k)*-.30);bottom:calc(var(--k)*-.30);transform:rotate(180deg)}
+.skl-title{position:relative;z-index:1;max-width:92vw;font-family:"Noto Serif Tamil","Latha","Nirmala UI",serif;font-weight:800;font-size:clamp(20px,5vw,32px);line-height:1.45;letter-spacing:.02em;text-wrap:balance;background:linear-gradient(180deg,#fff1c9 0%,#f0c46a 48%,#c98a2c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 6px rgba(0,0,0,.45))}
+.skl-orn{position:relative;z-index:1;width:min(70vw,340px);height:14px}
+.skl-orn::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:linear-gradient(90deg,transparent,#f4b927 25%,#f4b927 75%,transparent)}
+.skl-orn::after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;transform:translate(-50%,-50%) rotate(45deg);background:#f4b927;box-shadow:0 0 0 3px #3f0a04,0 0 0 4px #f4b927}
+.skl-stage{position:relative;z-index:1;width:min(78vw,420px);aspect-ratio:696/392;margin-top:clamp(4px,1.5vh,14px);animation:sklLeafIn .4s ease-out both}
+@keyframes sklLeafIn{from{opacity:0;transform:scale(.88)}to{opacity:1;transform:none}}
+.skl-paper{position:absolute;inset:0;filter:url(#sklPaper);animation:sklWobble 1.4s steps(1,end) infinite}
+@keyframes sklWobble{0%{transform:rotate(-.4deg)}12.5%{transform:rotate(.3deg) translate(.5px,-.5px)}25%{transform:rotate(-.2deg) translate(-.5px,.5px)}37.5%{transform:rotate(.45deg) translate(.5px,.5px)}50%{transform:rotate(-.3deg) translate(-.5px,-.5px)}62.5%{transform:rotate(.15deg) translate(0,.5px)}75%{transform:rotate(-.45deg) translate(.5px,0)}87.5%{transform:rotate(.25deg) translate(-.5px,-.5px)}100%{transform:rotate(-.4deg)}}
+.skl-paper img{display:block}
+.skl-base{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 14px 18px rgba(0,0,0,.5))}
+.skl-dish{position:absolute;visibility:hidden;filter:drop-shadow(0 3px 4px rgba(0,0,0,.55))}
+.skl-dish.on{visibility:visible}
+@media (prefers-reduced-motion:reduce){.skl-paper{animation:none;filter:none}}
+
+/* ===== NAME LOGO ===== */
+.brand-lockup{--h:36px;display:inline-flex;flex-direction:column;align-items:center;gap:calc(var(--h)*.14)}
+.brand-lockup img{display:block;width:auto}
+.bn-title{height:var(--h)}
+.bn-sub{height:calc(var(--h)*.5)}
+.brand-lockup.foot{--h:54px;align-items:flex-start}
+
+/* ===== DARK HEADER (gold name on brown, like the signboard) ===== */
+.nav{background:var(--brown2);box-shadow:0 5px 24px rgba(20,3,0,.35);border-bottom:1px solid rgba(244,185,39,.35)}
+.nav-links{color:#f3e2bf}
+.nav-call{background:transparent;border:1px solid var(--gold);color:var(--gold);white-space:nowrap;transition:.25s}
+.nav-call:hover{background:var(--gold);color:var(--brown)}
+.menu-toggle{color:var(--gold)}
+.nav-call,.nav-order-label{white-space:nowrap}.brand{margin-right:18px}
+
+/* ===== HERO LOGO: LARGE, FREEFORM WITH SILHOUETTE SHADOW ===== */
+.hero-food{min-width:0}
+.hero-food .food-ring{display:none}
+.hero-food img.hero-logo{
+  display:block;
+  width:min(620px,112%);
+  height:auto;
+  max-height:620px;
+  object-fit:contain;
+  object-position:center;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+  filter:drop-shadow(18px 18px 24px rgba(0,0,0,.78))
+         drop-shadow(8px 10px 12px rgba(0,0,0,.42));
+}
+@media(max-width:1000px){
+  .hero-food img.hero-logo{width:min(560px,90vw);height:auto;max-height:560px}
+}
+@media(max-width:720px){
+  .hero-food img.hero-logo{width:min(420px,88vw);height:auto;max-height:420px}
+}
+
+/* ===== CLOUD KITCHEN BUTTON ===== */
+.nav-ck{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border:1px solid var(--gold);border-radius:3px;background:var(--gold);color:var(--brown);font:800 13px "Catamaran",sans-serif;letter-spacing:.03em;white-space:nowrap;cursor:pointer;transition:.25s}
+.nav-ck svg{width:18px;height:18px;flex:0 0 auto}
+.nav-ck:hover{background:var(--brown);border-color:var(--gold);color:var(--gold)}
+.nav-ck-m{display:none}
+
+/* ===== CLOUD KITCHEN POPUP (4:3 card, responsive) ===== */
+.ck-screen{position:fixed;inset:0;z-index:99990;display:grid;place-items:center;padding:3vh 3vw;background:rgba(0,0,0,.9);opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s ease}
+.ck-screen.open{opacity:1;visibility:visible}
+.ck-card{container-type:inline-size;position:relative;display:flex;flex-direction:column;overflow:auto;width:min(100%,calc(88vh*4/3),980px);aspect-ratio:4/3;border:3px solid var(--gold);border-radius:6px;background:radial-gradient(ellipse 75% 60% at 50% 35%,#5c1508 0%,#3f0a04 60%,#220401 100%);box-shadow:0 20px 80px rgba(0,0,0,.7);color:#fff;transform:scale(.96);transition:transform .3s ease}
+.ck-card:focus{outline:none}
+.ck-screen.open .ck-card{transform:none}
+.ck-top{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:2.2cqw 3cqw 0}
+.ck-top .brand-lockup{--h:clamp(24px,3.6cqw,34px)}
+.ck-actions{display:flex;align-items:center;gap:10px}
+.ck-close{flex:0 0 auto;width:clamp(34px,4.4cqw,44px);height:clamp(34px,4.4cqw,44px);border:1px solid rgba(244,185,39,.65);border-radius:50%;background:transparent;color:var(--gold);font-size:clamp(22px,3cqw,30px);line-height:1;cursor:pointer;transition:.2s}
+.ck-close:hover{background:var(--gold);color:var(--brown)}
+.ck-pill{display:inline-flex;align-items:center;padding:.7em 1.3em;border:1px solid rgba(244,185,39,.65);border-radius:99px;color:var(--gold);font-weight:800;font-size:clamp(12px,1.5cqw,15px);white-space:nowrap;transition:.2s}
+.ck-pill:hover{background:var(--gold);color:var(--brown)}
+.ck-pill.bottom{display:none}
+.ck-body{flex:1 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1cqw 3cqw 3cqw;text-align:center}
+.ck-body h2{font-size:clamp(20px,3.4cqw,34px);font-weight:800;line-height:1.1}
+.ck-rows{--t:12.5cqw;display:flex;flex-direction:column;align-items:center;gap:2.6cqw;margin-top:2.2cqw}
+.ck-row{display:flex;justify-content:center;align-items:flex-start;gap:2.6cqw;opacity:0;transform:translateY(14px)}
+.ck-tile{width:var(--t);display:flex;flex-direction:column;align-items:center;gap:.7cqw;border-radius:10px;color:#cdb590;text-decoration:none;transition:color .2s}
+.ck-row.first .ck-tile{width:calc(var(--t)*1.15)}
+.ck-row.first .ck-name{width:30cqw}
+.ck-art{position:relative;display:block;width:100%;aspect-ratio:1;overflow:hidden;border:2px solid transparent;border-radius:8px;background:linear-gradient(145deg,var(--c1),var(--c2));box-shadow:0 8px 22px rgba(0,0,0,.35);transition:transform .2s ease,border-color .2s ease}
+.ck-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ck-mono{position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.92);font:800 clamp(16px,3.2cqw,34px) "Catamaran",sans-serif}
+.ck-name{font-size:clamp(10.5px,1.6cqw,15px);font-weight:700;line-height:1.25;text-wrap:balance}
+.ck-tile:hover,.ck-tile:focus-visible{color:#fff}
+.ck-tile:hover .ck-art,.ck-tile:focus-visible .ck-art{border-color:#fff;transform:scale(1.04)}
+.ck-tile:focus-visible{outline:2px solid var(--gold);outline-offset:5px}
+.ck-screen.open .ck-row{opacity:1;transform:none;transition:opacity .45s ease,transform .45s ease;transition-delay:calc(var(--r)*110ms + 150ms)}
+@media(max-width:720px),(max-aspect-ratio:1/1){
+  .ck-card{aspect-ratio:auto;width:min(100%,560px);max-height:92vh}
+  .ck-rows{--t:17.5cqw;gap:5cqw;margin-top:5cqw}
+  .ck-row{gap:3cqw}
+  .ck-tile{gap:6px}
+  .ck-row.first .ck-name{width:60cqw}
+  .ck-body{padding:3cqw 4cqw 5cqw}
+  .ck-pill.top{display:none}
+  .ck-pill.bottom{display:inline-flex;margin-top:6cqw;font-size:14px}
+  .ck-top{padding:4cqw 4cqw 0}
+  .ck-top .brand-lockup{--h:28px}
+}
+
+/* ===== LOCATION CARD 06: CLOUD KITCHEN (highlighted) ===== */
+.location-card.cloud{background:linear-gradient(160deg,#ffd45e 0%,#f4b927 55%,#e0a010 100%);border-top-color:var(--brown);box-shadow:0 0 0 2px rgba(244,185,39,.6),0 24px 50px rgba(0,0,0,.45);transform:translateY(-8px)}
+.location-card.cloud .location-number{color:rgba(63,10,4,.28)}
+.location-card.cloud>span,.location-card.cloud .hours b,.location-card.cloud h3{color:var(--brown)}
+.location-card.cloud p{color:#4d2a12}
+.location-card.cloud .hours{border-color:rgba(63,10,4,.25)}
+.location-card.cloud .location-phone{color:var(--brown)!important}
+.loc-actions{display:flex;flex-wrap:wrap;gap:10px}
+.location-card.cloud .directions-btn{border-color:var(--brown);color:var(--brown)!important}
+.location-card.cloud .directions-btn:hover{background:var(--brown);color:var(--gold)!important}
+.ck-open{display:inline-block;padding:11px 20px;border:1px solid var(--brown);background:var(--brown);color:var(--gold);font:800 12px "Catamaran",sans-serif;letter-spacing:1px;text-transform:uppercase;cursor:pointer;transition:all .3s ease}
+.ck-open:hover{background:transparent;color:var(--brown);transform:translateY(-2px)}
+
+/* ===== RESPONSIVE (header) ===== */
+@media(max-width:1480px){.nav-order-label{display:none}.nav-links{gap:20px}.nav-actions{gap:10px}}
+@media(max-width:1180px){.brand-lockup{--h:32px}}
+@media(max-width:1000px){.brand-lockup{--h:30px}.nav-ck{padding:10px 12px}.brand{margin-right:8px}}
+@media(max-width:720px){
+  .nav-links{background:var(--brown2);color:#f3e2bf;box-shadow:0 12px 20px rgba(0,0,0,.35)}
+  .nav-ck-m{display:block;color:var(--gold);font-weight:800}
+  .location-card.cloud{transform:none}
+  .brand-lockup.foot{--h:46px}
+}
+@media(prefers-reduced-motion:reduce){.ck-row{opacity:1;transform:none;transition:none!important}.ck-screen,.ck-card{transition:none}}
+
+
+
+
+
+/* ===== CLOUD KITCHEN FEATURE CARD: GOLD VERSION, GRID-ALIGNED ===== */
+.location-card{height:100%;}
+.location-card.cloud{
+  background:linear-gradient(160deg,#ffd45e 0%,#f4b927 55%,#e0a010 100%);
+  color:var(--brown);
+  border:1px solid rgba(63,10,4,.55);
+  border-top:6px solid var(--brown);
+  box-shadow:0 14px 34px rgba(0,0,0,.28),inset 0 0 0 1px rgba(255,255,255,.22);
+  transform:none;
+  overflow:hidden;
+}
+.location-card.cloud:before{
+  content:"FEATURED · MULTI-BRAND HUB";
+  display:inline-flex;
+  align-items:center;
+  width:max-content;
+  max-width:calc(100% - 70px);
+  padding:6px 10px;
+  margin:0 0 20px;
+  border:1px solid rgba(63,10,4,.35);
+  border-radius:3px;
+  background:rgba(63,10,4,.08);
+  color:var(--brown);
+  font:800 10px "Catamaran",sans-serif;
+  letter-spacing:.12em;
+}
+.location-card.cloud .location-number{color:rgba(63,10,4,.30);top:28px}
+.location-card.cloud .pin{color:var(--brown);margin-bottom:8px}
+.location-card.cloud>span{color:var(--brown)}
+.location-card.cloud h3{color:#351006}
+.location-card.cloud p{color:#4d2a12}
+.location-card.cloud .hours{border-color:rgba(63,10,4,.25)}
+.location-card.cloud .hours b{color:var(--brown)}
+.location-card.cloud .hours strong{color:#351006}
+.location-card.cloud .location-phone{
+  display:inline-flex;
+  align-items:center;
+  align-self:flex-start;
+  width:max-content;
+  max-width:100%;
+  margin:12px 0;
+  padding:10px 14px;
+  border:1px solid rgba(63,10,4,.5);
+  color:var(--brown)!important;
+  background:rgba(255,250,240,.18);
+}
+.location-card.cloud .loc-actions{display:flex;align-items:center;gap:10px;margin-top:4px;flex-wrap:wrap}
+.location-card.cloud .directions-btn,
+.location-card.cloud .ck-open{
+  display:inline-flex!important;
+  align-items:center;
+  justify-content:center;
+  min-height:43px;
+  margin:0!important;
+  padding:10px 14px;
+  border:1px solid var(--brown);
+  border-radius:2px;
+  font:800 11px "Catamaran",sans-serif;
+  letter-spacing:.08em;
+  white-space:nowrap;
+}
+.location-card.cloud .directions-btn{background:transparent;color:var(--brown)!important}
+.location-card.cloud .directions-btn:hover{background:var(--brown);color:var(--gold)!important}
+.location-card.cloud .ck-open{background:var(--brown);color:var(--gold)}
+.location-card.cloud .ck-open:hover{background:#5e1812;color:#fff0c8;transform:translateY(-2px)}
+@media(max-width:1200px){
+  .location-card.cloud .loc-actions{align-items:stretch;flex-direction:column}
+  .location-card.cloud .loc-actions>*{width:100%;}
+}
+@media(max-width:720px){
+  .location-card.cloud{transform:none;padding:30px}
+  .location-card.cloud .loc-actions{flex-direction:row;flex-wrap:wrap}
+  .location-card.cloud .loc-actions>*{width:auto;flex:1 1 145px}
+}
+
+/* ===== RESTORE ORIGINAL BRAND NAME TAGS ===== */
+.ck-tile{
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  padding:0!important;
+  box-shadow:none!important;
+  color:#d8bd91!important;
+  gap:7px!important;
+}
+.ck-art{
+  flex:0 0 auto;
+  background:#fffaf0;
+  border:2px solid var(--c1)!important;
+  border-radius:10px!important;
+  box-shadow:0 5px 14px rgba(0,0,0,.25)!important;
+}
+.ck-name{
+  display:block;
+  width:100%;
+  padding:0 2px;
+  margin:0;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  color:#d8bd91!important;
+  font-size:clamp(11px,1.55cqw,15px)!important;
+  font-weight:700;
+  line-height:1.25;
+  text-align:center;
+  text-wrap:balance;
+}
+.ck-tile:hover .ck-name,.ck-tile:focus-visible .ck-name{color:#fff4dc!important}
+@media(max-width:600px){
+  .ck-name{font-size:11px!important;line-height:1.2}
+  .ck-art{border-radius:9px!important}
+}
+
+/* ===== CLOUD KITCHEN: APP PICKER ===== */
+.ck-app-screen{position:absolute;inset:0;z-index:5;display:grid;place-items:center;padding:24px;background:rgba(24,4,1,.86);backdrop-filter:blur(7px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .22s ease,visibility .22s ease}
+.ck-app-screen.open{opacity:1;visibility:visible;pointer-events:auto}
+.ck-app-box{width:min(560px,92%);padding:clamp(22px,4cqw,38px);border:2px solid var(--gold);border-radius:10px;background:linear-gradient(145deg,#581508,#310702 72%);box-shadow:0 22px 65px rgba(0,0,0,.55);text-align:center}
+.ck-app-kicker{margin:0 0 8px;color:var(--gold);font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+.ck-app-box h3{margin:0;color:#fff4dc;font-size:clamp(21px,3.2cqw,30px);line-height:1.2}
+.ck-app-brand{margin:9px 0 24px;color:#d8bd91;font-size:clamp(12px,1.6cqw,15px);font-weight:700}
+.ck-app-options{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ck-app-option{min-height:118px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;padding:16px 12px;border:1px solid rgba(244,185,39,.5);border-radius:8px;background:#fffaf0;color:#3f0a04;text-decoration:none;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s}
+.ck-app-option:hover,.ck-app-option:focus-visible{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 10px 25px rgba(0,0,0,.28);outline:none}
+.ck-app-option img{display:block;width:auto;max-width:135px;height:48px;object-fit:contain}
+.ck-app-option span{font-size:12px;font-weight:800;letter-spacing:.08em}
+.ck-app-back{margin-top:20px;padding:9px 18px;border:1px solid rgba(244,185,39,.55);border-radius:30px;background:transparent;color:#ffdc8b;font:700 12px "Catamaran",sans-serif;cursor:pointer}
+.ck-app-back:hover{background:var(--gold);color:var(--brown)}
+.ck-tile{cursor:pointer}
+@media(max-width:520px){.ck-app-options{gap:9px}.ck-app-option{min-height:100px;padding:12px 6px}.ck-app-option img{max-width:105px;height:40px}}
+
+
+
+/* ===== MOBILE POLISH: COMPACT APP PICKER + PORTRAIT LAYOUT ===== */
+.ck-app-screen{padding:16px;}
+.ck-app-box{
+  width:min(390px,92%);
+  padding:22px 24px 18px;
+  border-width:1.5px;
+  border-radius:9px;
+  box-shadow:0 16px 48px rgba(0,0,0,.48),0 0 0 5px rgba(244,185,39,.07);
+}
+.ck-app-kicker{font-size:9px;letter-spacing:.15em;margin-bottom:6px}
+.ck-app-box h3{font-size:clamp(18px,2.4cqw,24px)}
+.ck-app-brand{font-size:12px;margin:7px 0 16px}
+.ck-app-options{gap:10px}
+.ck-app-option{min-height:88px;padding:10px 8px;gap:6px;border-radius:7px}
+.ck-app-option img{height:34px;max-width:108px}
+.ck-app-option span{font-size:10px;letter-spacing:.07em}
+.ck-app-back{margin-top:13px;padding:7px 15px;font-size:11px}
+
+/* Phone portrait: keep the kitchen selector scrollable and prevent clipped tiles. */
+@media(max-width:600px){
+  .ck-screen{padding:max(10px,env(safe-area-inset-top)) 10px max(10px,env(safe-area-inset-bottom));}
+  .ck-card{width:100%;max-width:460px;max-height:calc(100dvh - 20px);max-height:calc(100svh - 20px);aspect-ratio:auto;overflow-y:auto;overscroll-behavior:contain;border-width:2px;border-radius:8px;}
+  .ck-top{padding:15px 15px 0;gap:8px;}
+  .ck-top .brand-lockup{--h:23px}
+  .ck-actions{gap:7px}
+  .ck-close{width:34px;height:34px;font-size:22px}
+  .ck-body{justify-content:flex-start;padding:10px 12px 18px}
+  .ck-body h2{font-size:22px;margin:5px 0 0}
+  .ck-rows{width:100%;--t:clamp(76px,22vw,104px);gap:18px;margin-top:17px}
+  .ck-row{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));justify-items:center;gap:14px 9px;}
+  .ck-row.first{grid-template-columns:minmax(0,1fr)}
+  .ck-tile,.ck-row.first .ck-tile{width:100%;max-width:112px;gap:6px}
+  .ck-row.first .ck-tile{max-width:116px}
+  .ck-row.first .ck-name{width:100%;}
+  .ck-art{width:100%;}
+  .ck-name{font-size:11px;line-height:1.2}
+  .ck-pill.bottom{margin-top:18px;font-size:12px}
+  .ck-app-screen{position:fixed;inset:0;padding:16px;}
+  .ck-app-box{width:min(340px,100%);padding:19px 17px 15px;}
+  .ck-app-box h3{font-size:20px}
+  .ck-app-options{gap:9px}
+  .ck-app-option{min-height:78px;padding:8px 5px}
+  .ck-app-option img{height:30px;max-width:92px}
+  .ck-app-option span{font-size:10px}
+}
+@media(max-width:360px){
+  .ck-row{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .ck-row.first{grid-template-columns:minmax(0,1fr)}
+  .ck-tile{max-width:118px}
+  .ck-app-box{padding:17px 12px 14px}
+  .ck-app-option img{max-width:82px}
+}
+
+/* General small-screen overflow and touch-target safeguards. */
+@media(max-width:720px){
+  html,body{max-width:100%;overflow-x:hidden}
+  img,video,iframe{max-width:100%}
+  button,a{touch-action:manipulation}
+  .location-grid{grid-template-columns:minmax(0,1fr)}
+  .location-card.cloud{height:auto;min-width:0}
+  .location-card.cloud .loc-actions{align-items:flex-start}
+  .location-card.cloud .loc-actions>*{max-width:100%;}
+  .hero-food img.hero-logo{width:min(420px,88vw);height:auto;max-height:none}
+}
+
+
+
+/* ===== MOBILE HEADER: PROMINENT CLOUD KITCHEN SHORTCUT ===== */
+.nav-ck-mobile{display:none}
+@media(max-width:720px){
+  .nav{height:70px;padding:0 4%;gap:10px}
+  .brand{margin-right:auto;min-width:0;flex:0 1 auto}
+  .brand-lockup{--h:29px}
+  .nav-ck-mobile{
+    position:relative;isolation:isolate;overflow:hidden;
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    flex:0 0 auto;min-height:39px;padding:8px 11px;
+    border:1px solid #ffd66a;border-radius:7px;
+    background:linear-gradient(135deg,#ffe18a 0%,#f4b927 48%,#d9940b 100%);
+    color:#3f0a04;font:800 11px/1 "Catamaran",sans-serif;letter-spacing:.01em;
+    white-space:nowrap;cursor:pointer;
+    box-shadow:0 0 0 1px rgba(244,185,39,.22),0 3px 12px rgba(244,185,39,.25);
+    animation:ckMobilePulse 2.8s ease-in-out infinite;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .nav-ck-mobile svg{width:16px;height:16px;flex:0 0 auto}
+  .nav-ck-mobile:before{
+    content:"";position:absolute;z-index:-1;top:-60%;left:-65%;width:42%;height:220%;
+    transform:rotate(24deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.72),transparent);
+    animation:ckMobileShine 3.2s ease-in-out infinite;
+  }
+  .nav-ck-mobile:active{transform:scale(.96)}
+  .menu-toggle{display:grid;place-items:center;flex:0 0 36px;width:36px;height:40px;padding:0;font-size:27px;line-height:1;color:var(--gold)}
+  .nav-ck-m{display:none!important}
+}
+@keyframes ckMobileShine{0%,52%{left:-65%;opacity:0}62%{opacity:1}85%,100%{left:135%;opacity:0}}
+@keyframes ckMobilePulse{0%,100%{box-shadow:0 0 0 1px rgba(244,185,39,.22),0 3px 12px rgba(244,185,39,.22)}50%{box-shadow:0 0 0 3px rgba(244,185,39,.12),0 0 20px rgba(244,185,39,.55)}}
+@media(max-width:380px){
+  .nav{padding:0 3%;gap:7px}
+  .brand-lockup{--h:25px}
+  .nav-ck-mobile{padding:8px 8px;gap:4px;font-size:10px}
+  .nav-ck-mobile svg{width:14px;height:14px}
+  .menu-toggle{flex-basis:32px;width:32px}
+}
+@media(prefers-reduced-motion:reduce){.nav-ck-mobile,.nav-ck-mobile:before{animation:none}}
+
+</style></noscript>
+</head>
+<body>
+<!-- ===== INTRO LOADING SCREEN ===== -->
+<div id="skLoader" role="status" aria-label="Loading">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <g id="sklKolamLine"><path d="M0,-150 C26,-160 32,-180 0,-197 C-32,-180 -26,-160 0,-150Z" transform="rotate(0.0)"/><path d="M0,-150 C26,-160 32,-180 0,-197 C-32,-180 -26,-160 0,-150Z" transform="rotate(22.5)"/><path d="M0,-150 C26,-160 32,-180 0,-197 C-32,-180 -26,-160 0,-150Z" transform="rotate(45.0)"/><path d="M0,-150 C26,-160 32,-180 0,-197 C-32,-180 -26,-160 0,-150Z" transform="rotate(67.5)"/><path d="M0,-150 C26,-160 32,-180 0,-197 C-32,-180 -26,-160 0,-150Z" transform="rotate(90.0)"/><path d="M0,-150 C26,-160 32,-180 0,-197 C-32,-180 -26,-160 0,-150Z" transform="rotate(112.5)"/><path d="M0,-150 C26,-160 32,-180 0,-197 C-32,-180 -26,-160 0,-150Z" transform="rotate(135.0)"/><path d="M0,-150 C26,-160 32,-180 0,-197 C-32,-180 -26,-160 0,-150Z" transform="rotate(157.5)"/><path d="M0,-150 C26,-160 32,-180 0,-197 C-32,-180 -26,-160 0,-150Z" transform="rotate(180.0)"/><path d="M0,-150 C26,-160 32,-180 0,-197 C-32,-180 -26,-160 0,-150Z" transform="rotate(202.5)"/><path d="M0,-150 C26,-160 32,-180 0,-197 C-32,-180 -26,-160 0,-150Z" transform="rotate(225.0)"/><path d="M0,-150 C26,-160 32,-180 0,-197 C-32,-180 -26,-160 0,-150Z" transform="rotate(247.5)"/><path d="M0,-150 C26,-160 32,-180 0,-197 C-32,-180 -26,-160 0,-150Z" transform="rotate(270.0)"/><path d="M0,-150 C26,-160 32,-180 0,-197 C-32,-180 -26,-160 0,-150Z" transform="rotate(292.5)"/><path d="M0,-150 C26,-160 32,-180 0,-197 C-32,-180 -26,-160 0,-150Z" transform="rotate(315.0)"/><path d="M0,-150 C26,-160 32,-180 0,-197 C-32,-180 -26,-160 0,-150Z" transform="rotate(337.5)"/><path d="M0,-160 C5,-166 5,-172 0,-178 C-5,-172 -5,-166 0,-160Z" transform="rotate(11.25)"/><path d="M0,-160 C5,-166 5,-172 0,-178 C-5,-172 -5,-166 0,-160Z" transform="rotate(33.75)"/><path d="M0,-160 C5,-166 5,-172 0,-178 C-5,-172 -5,-166 0,-160Z" transform="rotate(56.25)"/><path d="M0,-160 C5,-166 5,-172 0,-178 C-5,-172 -5,-166 0,-160Z" transform="rotate(78.75)"/><path d="M0,-160 C5,-166 5,-172 0,-178 C-5,-172 -5,-166 0,-160Z" transform="rotate(101.25)"/><path d="M0,-160 C5,-166 5,-172 0,-178 C-5,-172 -5,-166 0,-160Z" transform="rotate(123.75)"/><path d="M0,-160 C5,-166 5,-172 0,-178 C-5,-172 -5,-166 0,-160Z" transform="rotate(146.25)"/><path d="M0,-160 C5,-166 5,-172 0,-178 C-5,-172 -5,-166 0,-160Z" transform="rotate(168.75)"/><path d="M0,-160 C5,-166 5,-172 0,-178 C-5,-172 -5,-166 0,-160Z" transform="rotate(191.25)"/><path d="M0,-160 C5,-166 5,-172 0,-178 C-5,-172 -5,-166 0,-160Z" transform="rotate(213.75)"/><path d="M0,-160 C5,-166 5,-172 0,-178 C-5,-172 -5,-166 0,-160Z" transform="rotate(236.25)"/><path d="M0,-160 C5,-166 5,-172 0,-178 C-5,-172 -5,-166 0,-160Z" transform="rotate(258.75)"/><path d="M0,-160 C5,-166 5,-172 0,-178 C-5,-172 -5,-166 0,-160Z" transform="rotate(281.25)"/><path d="M0,-160 C5,-166 5,-172 0,-178 C-5,-172 -5,-166 0,-160Z" transform="rotate(303.75)"/><path d="M0,-160 C5,-166 5,-172 0,-178 C-5,-172 -5,-166 0,-160Z" transform="rotate(326.25)"/><path d="M0,-160 C5,-166 5,-172 0,-178 C-5,-172 -5,-166 0,-160Z" transform="rotate(348.75)"/><circle r="141"/><circle r="133"/><path d="M0,-72 C36,-88 44,-114 0,-131 C-44,-114 -36,-88 0,-72Z" transform="rotate(0)"/><path d="M0,-72 C36,-88 44,-114 0,-131 C-44,-114 -36,-88 0,-72Z" transform="rotate(45)"/><path d="M0,-72 C36,-88 44,-114 0,-131 C-44,-114 -36,-88 0,-72Z" transform="rotate(90)"/><path d="M0,-72 C36,-88 44,-114 0,-131 C-44,-114 -36,-88 0,-72Z" transform="rotate(135)"/><path d="M0,-72 C36,-88 44,-114 0,-131 C-44,-114 -36,-88 0,-72Z" transform="rotate(180)"/><path d="M0,-72 C36,-88 44,-114 0,-131 C-44,-114 -36,-88 0,-72Z" transform="rotate(225)"/><path d="M0,-72 C36,-88 44,-114 0,-131 C-44,-114 -36,-88 0,-72Z" transform="rotate(270)"/><path d="M0,-72 C36,-88 44,-114 0,-131 C-44,-114 -36,-88 0,-72Z" transform="rotate(315)"/><path d="M0,-84 C11,-98 11,-112 0,-124 C-11,-112 -11,-98 0,-84Z" transform="rotate(22.5)"/><path d="M0,-84 C11,-98 11,-112 0,-124 C-11,-112 -11,-98 0,-84Z" transform="rotate(67.5)"/><path d="M0,-84 C11,-98 11,-112 0,-124 C-11,-112 -11,-98 0,-84Z" transform="rotate(112.5)"/><path d="M0,-84 C11,-98 11,-112 0,-124 C-11,-112 -11,-98 0,-84Z" transform="rotate(157.5)"/><path d="M0,-84 C11,-98 11,-112 0,-124 C-11,-112 -11,-98 0,-84Z" transform="rotate(202.5)"/><path d="M0,-84 C11,-98 11,-112 0,-124 C-11,-112 -11,-98 0,-84Z" transform="rotate(247.5)"/><path d="M0,-84 C11,-98 11,-112 0,-124 C-11,-112 -11,-98 0,-84Z" transform="rotate(292.5)"/><path d="M0,-84 C11,-98 11,-112 0,-124 C-11,-112 -11,-98 0,-84Z" transform="rotate(337.5)"/><ellipse cy="-36" rx="15" ry="32" transform="rotate(0)"/><ellipse cy="-36" rx="15" ry="32" transform="rotate(45)"/><ellipse cy="-36" rx="15" ry="32" transform="rotate(90)"/><ellipse cy="-36" rx="15" ry="32" transform="rotate(135)"/><ellipse cy="-36" rx="15" ry="32" transform="rotate(180)"/><ellipse cy="-36" rx="15" ry="32" transform="rotate(225)"/><ellipse cy="-36" rx="15" ry="32" transform="rotate(270)"/><ellipse cy="-36" rx="15" ry="32" transform="rotate(315)"/><circle r="64"/><circle r="9"/><path d="M0,-52 L7,-44 L0,-36 L-7,-44Z" transform="rotate(22.5)"/><path d="M0,-52 L7,-44 L0,-36 L-7,-44Z" transform="rotate(67.5)"/><path d="M0,-52 L7,-44 L0,-36 L-7,-44Z" transform="rotate(112.5)"/><path d="M0,-52 L7,-44 L0,-36 L-7,-44Z" transform="rotate(157.5)"/><path d="M0,-52 L7,-44 L0,-36 L-7,-44Z" transform="rotate(202.5)"/><path d="M0,-52 L7,-44 L0,-36 L-7,-44Z" transform="rotate(247.5)"/><path d="M0,-52 L7,-44 L0,-36 L-7,-44Z" transform="rotate(292.5)"/><path d="M0,-52 L7,-44 L0,-36 L-7,-44Z" transform="rotate(337.5)"/></g>
+      <g id="sklKolamDots"><circle cx="0.0" cy="-190.0" r="2.4"/><circle cx="37.1" cy="-186.3" r="1.6"/><circle cx="72.7" cy="-175.5" r="2.4"/><circle cx="105.6" cy="-158.0" r="1.6"/><circle cx="134.4" cy="-134.4" r="2.4"/><circle cx="158.0" cy="-105.6" r="1.6"/><circle cx="175.5" cy="-72.7" r="2.4"/><circle cx="186.3" cy="-37.1" r="1.6"/><circle cx="190.0" cy="-0.0" r="2.4"/><circle cx="186.3" cy="37.1" r="1.6"/><circle cx="175.5" cy="72.7" r="2.4"/><circle cx="158.0" cy="105.6" r="1.6"/><circle cx="134.4" cy="134.4" r="2.4"/><circle cx="105.6" cy="158.0" r="1.6"/><circle cx="72.7" cy="175.5" r="2.4"/><circle cx="37.1" cy="186.3" r="1.6"/><circle cx="0.0" cy="190.0" r="2.4"/><circle cx="-37.1" cy="186.3" r="1.6"/><circle cx="-72.7" cy="175.5" r="2.4"/><circle cx="-105.6" cy="158.0" r="1.6"/><circle cx="-134.4" cy="134.4" r="2.4"/><circle cx="-158.0" cy="105.6" r="1.6"/><circle cx="-175.5" cy="72.7" r="2.4"/><circle cx="-186.3" cy="37.1" r="1.6"/><circle cx="-190.0" cy="0.0" r="2.4"/><circle cx="-186.3" cy="-37.1" r="1.6"/><circle cx="-175.5" cy="-72.7" r="2.4"/><circle cx="-158.0" cy="-105.6" r="1.6"/><circle cx="-134.4" cy="-134.4" r="2.4"/><circle cx="-105.6" cy="-158.0" r="1.6"/><circle cx="-72.7" cy="-175.5" r="2.4"/><circle cx="-37.1" cy="-186.3" r="1.6"/><circle cx="20.3" cy="-102.0" r="2.2"/><circle cx="57.8" cy="-86.5" r="2.2"/><circle cx="86.5" cy="-57.8" r="2.2"/><circle cx="102.0" cy="-20.3" r="2.2"/><circle cx="102.0" cy="20.3" r="2.2"/><circle cx="86.5" cy="57.8" r="2.2"/><circle cx="57.8" cy="86.5" r="2.2"/><circle cx="20.3" cy="102.0" r="2.2"/><circle cx="-20.3" cy="102.0" r="2.2"/><circle cx="-57.8" cy="86.5" r="2.2"/><circle cx="-86.5" cy="57.8" r="2.2"/><circle cx="-102.0" cy="20.3" r="2.2"/><circle cx="-102.0" cy="-20.3" r="2.2"/><circle cx="-86.5" cy="-57.8" r="2.2"/><circle cx="-57.8" cy="-86.5" r="2.2"/><circle cx="-20.3" cy="-102.0" r="2.2"/><circle r="4.5"/></g>
+      <g id="sklKolam">
+        <use href="#sklKolamLine" fill="none" stroke="#f4b927" stroke-opacity=".28" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <use href="#sklKolamLine" fill="none" stroke="#fff1cf" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <use href="#sklKolamDots" fill="#f3c46a"/>
+      </g>
+      <filter id="sklPaper" x="-6%" y="-6%" width="112%" height="112%">
+        <feTurbulence id="sklTurb" type="fractalNoise" baseFrequency="0.028 0.034" numOctaves="2" seed="1" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="2" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </defs>
+  </svg>
+  <svg class="skl-kolam tl" viewBox="-200 -200 400 400" aria-hidden="true"><use href="#sklKolam"/></svg>
+  <svg class="skl-kolam br" viewBox="-200 -200 400 400" aria-hidden="true"><use href="#sklKolam"/></svg>
+  <div class="skl-title">காரைக்குடி கற்பகம் மெஸ் - சசி கடை</div>
+  <div class="skl-orn"></div>
+  <div class="skl-stage">
+    <div class="skl-paper">
+      <img class="skl-base" src="loader/00-leaf.webp" alt="">
+      <img class="skl-dish" src="loader/01-rice.webp" style="left:32.615%;top:32.908%;width:33.477%" alt="">
+      <img class="skl-dish" src="loader/02-curry.webp" style="left:38.075%;top:42.857%;width:21.121%" alt="">
+      <img class="skl-dish" src="loader/03-sambar.webp" style="left:28.879%;top:7.908%;width:13.937%" alt="">
+      <img class="skl-dish" src="loader/04-poriyal.webp" style="left:10.489%;top:28.571%;width:16.81%" alt="">
+      <img class="skl-dish" src="loader/05-pickle.webp" style="left:66.236%;top:34.694%;width:9.483%" alt="">
+      <img class="skl-dish" src="loader/06-rasam.webp" style="left:44.397%;top:6.378%;width:13.649%" alt="">
+      <img class="skl-dish" src="loader/07-appalam.webp" style="left:9.483%;top:52.551%;width:22.557%" alt="">
+      <img class="skl-dish" src="loader/08-curd.webp" style="left:59.626%;top:8.163%;width:13.362%" alt="">
+      <img class="skl-dish" src="loader/09-fry.webp" style="left:74.856%;top:23.214%;width:18.103%" alt="">
+      <img class="skl-dish" src="loader/10-fry.webp" style="left:67.241%;top:51.786%;width:18.678%" alt="">
+    </div>
+  </div>
+</div>
+
+
+  <div class="top-strip">
+    <span>சுவை • பாரம்பரியம் • செட்டிநாடு மணம்</span>
+    <span>Every Evening · 6:00 PM – 1:00 AM</span>
+  </div>
+
+  <header class="nav">
+    <a class="brand" href="#home" aria-label="Sasi Kadai home"><span class="brand-lockup"><img class="bn-title" src="01_main_title_sasi_kadai.png" alt="Sasi Kadai" width="1100" height="194"><img class="bn-sub" src="02_subtitle_chettinad_special.png" alt="Chettinadu Special" width="664" height="73"></span></a>
+    <button class="nav-ck-mobile" type="button" onclick="openCloudKitchen(event)" aria-haspopup="dialog" aria-label="Open Cloud Kitchen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .6-7.96A5.5 5.5 0 0 0 7.1 8.6 4.7 4.7 0 0 0 7 18z"/></svg>
+      <span>Cloud Kitchen</span>
+    </button>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#specials">Specials</a>
+      <a href="#menu">Menu</a>
+      <a href="#locations">Locations</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-ck-m" href="#" onclick="openCloudKitchen(event)">Cloud Kitchen</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="nav-ck" type="button" onclick="openCloudKitchen(event)" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .6-7.96A5.5 5.5 0 0 0 7.1 8.6 4.7 4.7 0 0 0 7 18z"/></svg>Cloud Kitchen</button>
+      <div class="nav-order" aria-label="Order online">
+        <span class="nav-order-label">Order on</span>
+        <a href="https://www.swiggy.com/menu/1470701?source=sharing" target="_blank" rel="noopener" aria-label="Order on Swiggy"><img src="swiggy-logo.png" alt="Swiggy"></a>
+        <a href="https://www.zomato.com/chennai/karaikudi-karpagam-mess-madipakkam/order" target="_blank" rel="noopener" aria-label="Order on Zomato"><img src="zomato-logo.png" alt="Zomato"></a>
+      </div>
+      <a class="nav-call" href="tel:+919840103067">Call Now</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-pattern"></div>
+      <div class="hero-content">
+        <div class="eyebrow">ஸ்ரீ பதினெட்டாம் படி கருப்பன் துணை</div>
+        <h1><span class="star">★</span> சசி கடை <span class="star">★</span></h1>
+        <p class="hero-title">SASI KADAI <span>•</span> CHETTINADU SPECIAL</p>
+        <p class="hero-copy">நாட்டு மணமும், செட்டிநாட்டு சுவையும் சேர்ந்த இரவு விருந்து.</p>
+        <p class="hero-copy en">Bold Chettinadu flavours, hot parottas and unforgettable dinner specials — served the local way.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#menu">Explore Menu</a>
+          <a class="btn btn-outline" href="https://wa.me/919840103067?text=Vanakkam%20Sasi%20Kadai%2C%20I%20would%20like%20to%20know%20today%27s%20menu." target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+        <div class="hero-note">🍽️ Dinner only · 6:00 PM – 1:00 AM</div>
+        <div class="hero-delivery">
+          <span class="hero-delivery-label">Also available on</span>
+          <img class="delivery-logo swiggy no-link" src="swiggy-logo.png" alt="Swiggy">
+          <img class="delivery-logo zomato no-link" src="zomato-logo.png" alt="Zomato">
+        </div>
+      </div>
+      <div class="hero-food">
+        <div class="food-ring"></div>
+        <img class="hero-logo" src="sasi-logo.png" alt="Sasi Kadai - Chettinadu Special">
+      </div>
+    </section>
+
+    <section class="marquee">
+      <span>கொத்து பரோட்டா</span><i>✦</i><span>கறி தோசை</span><i>✦</i><span>செட்டிநாடு சிக்கன்</span><i>✦</i><span>மட்டன் ஸ்பெஷல்ஸ்</span><i>✦</i>
+    </section>
+
+    <section class="section intro" id="specials">
+      <div class="section-heading">
+        <span class="kural">சுவை என்பது நினைவில் நிற்கும் அனுபவம்</span>
+        <h2>Our <em>Signature</em> Taste</h2>
+        <p>சாதாரண இரவு உணவு இல்லை — வீட்டுச் சுவையும், செட்டிநாட்டு காரசாரமும் சேர்ந்த ஒரு முழு அனுபவம்.</p>
+      </div>
+     <div class="signature-grid">
+
+  <article class="signature-card">
+    <img src="karidosa.jpg" alt="Kari Dosa">
+    <h3>Kari Dosa</h3>
+    <p>Soft dosa layered with spicy Chettinad meat masala.</p>
+  </article>
+
+  <article class="signature-card">
+    <img src="kothuporatta.jpg" alt="Kothu Parotta">
+    <h3>Kothu Parotta</h3>
+    <p>Chopped parotta tossed with masala, egg and your choice of meat.</p>
+  </article>
+
+  <article class="signature-card">
+    <img src="Nattu Kozhi Masala.jpg" alt="Chettinadu Chicken">
+    <h3>Chettinadu Chicken</h3>
+    <p>Bold roasted spices, curry leaves and rich Chettinad masala.</p>
+  </article>
+
+</div>
+    </section>
+
+    <section class="story">
+      <div class="story-image">
+        <img src="sasi2.jpeg" alt="Sasi Kadai Chettinadu food special">
+      </div>
+      <div class="story-copy">
+        <span class="kural">நம்ம ஊரு சுவை • நம்ம கடை</span>
+        <h2>Traditional at heart.<br><em>Local by soul.</em></h2>
+        <p>Sasi Kadai brings together the flavours people crave after sunset — sizzling parotta, hot dosa, spicy Chettinadu chicken and hearty mutton dishes.</p>
+        <p class="tamil">மடிப்பாக்கம் இரவு நேர உணவின் சுவையை இன்னும் கொஞ்சம் ஸ்பெஷலாக்கும் சசி கடை.</p>
+        <a class="text-link" href="#locations">Find our locations <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading">
+        <span class="kural">இரவு 6 மணி முதல் அதிகாலை 1 மணி வரை</span>
+        <h2>The <em>Dinner</em> Menu</h2>
+        <p>Pick your favourite. Add a side. Make it a proper Tamil night.</p>
+      </div>
+
+     <div class="menu-tabs" role="tablist">
+
+  <button class="menu-photo-button" onclick="openMenuCard()">
+    Menu
+  </button>
+
+  <button class="tab active" data-filter="all">All</button>
+  <button class="tab" data-filter="parotta">Parotta</button>
+  <button class="tab" data-filter="dosa">Dosa</button>
+  <button class="tab" data-filter="chicken">Chicken</button>
+  <button class="tab" data-filter="mutton">Mutton</button>
+  <button class="tab" data-filter="sides">Sides</button>
+
+</div>
+
+      <div class="menu-grid">
+        <article class="menu-card" data-category="parotta">
+          <div class="menu-photo"><img src="Egg Paneer stuffed Veechu Parotta.jpg" alt="Parotta"></div>
+          <div class="menu-body"><span>PAROTTA</span><h3>Veechu Parotta</h3><p>Flaky, layered and hot off the tawa.</p></div>
+        </article>
+        <article class="menu-card" data-category="parotta">
+          <div class="menu-photo"><img src="kothuporatta.jpg" alt="Kothu parotta style dish"></div>
+          <div class="menu-body"><span>SASI KADAI SPECIAL</span><h3>Kothu Parotta</h3><p>Street-style chopped parotta with masala.</p></div>
+        </article>
+        <article class="menu-card" data-category="dosa">
+          <div class="menu-photo"><img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=700&q=80" alt="Dosa"></div>
+          <div class="menu-body"><span>DOSA</span><h3>Plain Dosa</h3><p>Crisp edges, soft centre and chutney.</p></div>
+        </article>
+        <article class="menu-card" data-category="dosa">
+          <div class="menu-photo"><img src="karidosa.jpg" alt="Kari dosa"></div>
+          <div class="menu-body"><span>SIGNATURE</span><h3>Kari Dosa</h3><p>Dosa layered with spicy meat masala.</p></div>
+        </article>
+        <article class="menu-card" data-category="chicken">
+          <div class="menu-photo"><img src="Nattu Kozhi Masala.jpg" alt="Chettinadu chicken"></div>
+          <div class="menu-body"><span>CHETTINADU CHICKEN</span><h3>Chicken Special</h3><p>Roasted spices, curry leaves and rich masala.</p></div>
+        </article>
+        <article class="menu-card" data-category="mutton">
+          <div class="menu-photo"><img src="https://images.unsplash.com/photo-1545247181-516773cae754?auto=format&fit=crop&w=700&q=80" alt="Mutton curry"></div>
+          <div class="menu-body"><span>MUTTON</span><h3>Mutton Special</h3><p>Slow-cooked, peppery and deeply aromatic.</p></div>
+        </article>
+        <article class="menu-card" data-category="sides">
+          <div class="menu-photo"><img src="Indian masala omelette recipe.jpg" alt="South Indian side dishes"></div>
+          <div class="menu-body"><span>SIDE DISH</span><h3>Egg Sides</h3><p>Perfect companions for parotta and dosa.</p></div>
+        </article>
+        <article class="menu-card" data-category="sides">
+          <div class="menu-photo"><img src="sides.jpg" alt="Our side dishes"></div>
+          <div class="menu-body"><span>TO SHARE</span><h3>Chettinadu Sides</h3><p>Spicy, savoury and made for the table.</p></div>
+        </article>
+      </div>
+      <p class="menu-disclaimer">* Prices can be added/updated when your final menu is ready.</p>
+    </section>
+
+   <section class="locations" id="locations">
+
+<div class="section-heading light">
+    <span class="kural">ஆறு இடங்கள் • ஒரே சுவை</span>
+    <h2>Come <em>Find Us</em></h2>
+</div>
+
+<div class="location-grid">
+<!-- 01 - Madipakkam -->
+
+<article class="location-card">
+    <div class="location-number">01</div>
+    <div class="pin">📍</div>
+    <span>MAIN RESTAURANT</span>
+    <h3>Madipakkam</h3>
+    <p>Madipakkam, Chennai</p>
+
+<div class="hours">
+    <b>HOURS</b>
+    <strong>6 PM – 1 AM</strong>
+</div>
+
+<a class="location-phone" href="tel:+919840103067">
+    📞 98401 03067
+</a>
+
+<a class="directions-btn"
+   href="https://maps.app.goo.gl/zL9aSbjn2y1m8ZQ37"
+   target="_blank"
+   rel="noopener noreferrer">
+    Get Directions →
+</a>
+
+</article>
+
+<!-- 02 - Puzhuthivakkam -->
+
+<article class="location-card truck">
+    <div class="location-number">02</div>
+    <div class="pin">🚚</div>
+    <span>FOOD TRUCK</span>
+    <h3>Puzhuthivakkam</h3>
+    <p>Puzhuthivakkam, Chennai</p>
+
+<div class="hours">
+    <b>HOURS</b>
+    <strong>6 PM – 1 AM</strong>
+</div>
+
+<a class="location-phone" href="tel:+919840103067">
+    📞 98401 03067
+</a>
+
+<a class="directions-btn"
+   href="https://maps.app.goo.gl/tFcXCwyQjPHnRiP27"
+   target="_blank"
+   rel="noopener noreferrer">
+    Get Directions →
+</a>
+
+</article>
+
+<!-- 03 - Velachery -->
+
+<article class="location-card truck">
+    <div class="location-number">03</div>
+    <div class="pin">🚚</div>
+    <span>FOOD TRUCK</span>
+    <h3>Velachery</h3>
+    <p>Near GRT Jewellers</p>
+
+<div class="hours">
+    <b>HOURS</b>
+    <strong>6 PM – 1:30 AM</strong>
+</div>
+
+<a class="location-phone" href="tel:+919094793113">
+    📞 90947 93113
+</a>
+
+<a class="directions-btn"
+   href="https://maps.app.goo.gl/M9Bg4wan7CVZDNAS8?g_st=ac"
+   target="_blank"
+   rel="noopener noreferrer">
+    Get Directions →
+</a>
+
+</article>
+
+<!-- 04 - Guduvanchery -->
+
+<article class="location-card">
+    <div class="location-number">04</div>
+    <div class="pin">📍</div>
+    <span>RESTAURANT</span>
+    <h3>Guduvanchery</h3>
+    <p>Guduvanchery Main Road</p>
+
+<div class="hours">
+    <b>HOURS</b>
+    <strong>6 PM – 1 AM</strong>
+</div>
+
+<a class="location-phone" href="tel:+917092436275">
+    📞 70924 36275
+</a>
+
+<a class="directions-btn"
+   href="https://maps.app.goo.gl/RDiNmmxMzznLj5nw8"
+   target="_blank"
+   rel="noopener noreferrer">
+    Get Directions →
+</a>
+
+</article>
+
+<!-- 05 - Urapakkam -->
+
+<article class="location-card">
+    <div class="location-number">05</div>
+    <div class="pin">📍</div>
+    <span>RESTAURANT</span>
+    <h3>Urapakkam</h3>
+    <p>Urapakkam Main Road</p>
+
+<div class="hours">
+    <b>HOURS</b>
+    <strong>6 PM – 1 AM</strong>
+</div>
+
+<a class="location-phone" href="tel:+917092436275">
+    📞 70924 36275
+</a>
+
+<a class="directions-btn"
+   href="https://maps.app.goo.gl/yL7fgcF4PqM39mSS9?g_st=ac"
+   target="_blank"
+   rel="noopener noreferrer">
+    Get Directions →
+</a>
+
+</article>
+
+<!-- 06 - Cloud Kitchen -->
+
+<article class="location-card cloud">
+    <div class="location-number">06</div>
+    <div class="pin">🍳</div>
+    <span>CLOUD KITCHEN</span>
+    <h3>Puzhuthivakkam</h3>
+    <p>Plot 5161, 9th Street, Ram Nagar (North), Ullagaram, Chennai</p>
+
+<div class="hours">
+    <b>BRANDS</b>
+    <strong>8 brands, one kitchen</strong>
+</div>
+
+<a class="location-phone" href="tel:+919345746676">
+    📞 93457 46676
+</a>
+
+<div class="loc-actions">
+<a class="directions-btn"
+   href="https://maps.app.goo.gl/MpoVBfgtpiQ6Yq4S7"
+   target="_blank"
+   rel="noopener noreferrer">
+    Get Directions →
+</a>
+<button class="ck-open" type="button" onclick="openCloudKitchen(event)">View brands</button>
+</div>
+
+</article>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+      <div class="contact-inner">
+        <span class="kural">ஒரு கால் • ஒரு மெசேஜ் • ஒரு நல்ல இரவு உணவு</span>
+        <h2>Ready for <em>something spicy?</em></h2>
+        <p>Call us or send a WhatsApp message for tonight's specials.</p>
+        <div class="contact-actions">
+          <a class="btn btn-gold" href="tel:+919840103067">☎ 98401 03067</a>
+          <a class="btn btn-whatsapp" href="https://wa.me/919840103067?text=Vanakkam%20Sasi%20Kadai%2C%20I%20want%20to%20order%2Fask%20about%20the%20menu." target="_blank" rel="noopener">WhatsApp Us</a>
+         <a class="btn btn-delivery" href="https://www.swiggy.com/menu/1470701?source=sharing" target="_blank" rel="noopener" aria-label="Order on Swiggy"><img src="swiggy-logo.png" alt="Swiggy"></a>
+         <a class="btn btn-delivery" href="https://www.zomato.com/chennai/karaikudi-karpagam-mess-madipakkam/order" target="_blank" rel="noopener" aria-label="Order on Zomato"><img src="zomato-logo.png" alt="Zomato"></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-pattern"></div>
+    <div class="footer-main">
+      <div class="footer-brand"><span class="brand-lockup foot"><img class="bn-title" src="01_main_title_sasi_kadai.png" alt="Sasi Kadai" width="1100" height="194"><img class="bn-sub" src="02_subtitle_chettinad_special.png" alt="Chettinadu Special" width="664" height="73"></span></div>
+      <p>மடிப்பாக்கம் • புழுதிவாக்கம்<br>Chennai, Tamil Nadu</p>
+      <p class="footer-hours">Dinner · 6:00 PM – 1:00 AM</p>
+      <div class="footer-social"><a href="tel:+919840103067">Call</a><a href="https://wa.me/919840103067" target="_blank" rel="noopener">WhatsApp</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Sasi Kadai. All rights reserved.</span><span>Made with ❤️ in Chennai</span></div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => { const isOpen = nav.classList.toggle('open'); toggle.setAttribute('aria-expanded', String(isOpen)); });
+
+    document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); }));
+
+    const tabs = document.querySelectorAll('.tab');
+    const cards = document.querySelectorAll('.menu-card');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        const filter = tab.dataset.filter;
+        cards.forEach(card => {
+          card.style.display = (filter === 'all' || card.dataset.category === filter) ? '' : 'none';
+        });
+      });
+    });
+    /* =========================================
+   MENU CARD VIEWER
+========================================= */
+
+const menuPages = [
+    "menu-page-1.jpg",
+    "menu-page-2.jpg"
+];
+
+let currentMenuPage = 0;
+
+function openMenuViewer(){
+    currentMenuPage = 0;
+
+    document.getElementById("menuViewer").classList.add("open");
+
+    updateMenuPage();
+
+    document.body.style.overflow = "hidden";
+}
+
+function closeMenuViewer(){
+    document.getElementById("menuViewer").classList.remove("open");
+
+    document.body.style.overflow = "";
+}
+
+function updateMenuPage(){
+
+    const image = document.getElementById("menuPageImage");
+    const pageNumber = document.getElementById("menuPageNumber");
+
+    image.style.opacity = "0";
+
+    setTimeout(() => {
+
+        image.src = menuPages[currentMenuPage];
+
+        pageNumber.textContent =
+            "PAGE " + (currentMenuPage + 1) + " / " + menuPages.length;
+
+        image.style.opacity = "1";
+
+    },150);
+}
+
+function changeMenuPage(direction){
+
+    currentMenuPage += direction;
+
+    if(currentMenuPage < 0){
+        currentMenuPage = menuPages.length - 1;
+    }
+
+    if(currentMenuPage >= menuPages.length){
+        currentMenuPage = 0;
+    }
+
+    updateMenuPage();
+}
+
+
+/* CLOSE WITH ESC */
+
+document.addEventListener("keydown", function(e){
+
+    if(e.key === "Escape"){
+        closeMenuViewer();
+    }
+
+    if(e.key === "ArrowRight"){
+        changeMenuPage(1);
+    }
+
+    if(e.key === "ArrowLeft"){
+        changeMenuPage(-1);
+    }
+
+});
+  </script>
+  <!-- MENU CARD VIEWER -->
+<div id="menuModal" class="menu-modal">
+  <button class="menu-close" onclick="closeMenu()">×</button>
+
+  <img
+    src="menucard.jpeg"
+    alt="Sasi Kadai Menu"
+    class="menu-full-image"
+  >
+</div>
+<!-- MENU CARD POPUP -->
+
+<div id="menuCardPopup" class="menu-card-popup">
+
+  <button class="menu-card-close" onclick="closeMenuCard()">
+    ×
+  </button>
+
+  <img
+    src="menu2.jpg"
+    alt="Sasi Kadai Menu"
+    class="menu-card-image"
+  >
+
+</div>
+
+<script>
+function openMenuCard() {
+  document.getElementById("menuCardPopup").classList.add("active");
+  document.body.style.overflow = "hidden";
+}
+
+function closeMenuCard() {
+  document.getElementById("menuCardPopup").classList.remove("active");
+  document.body.style.overflow = "";
+}
+
+document.getElementById("menuCardPopup").addEventListener("click", function(e) {
+  if (e.target === this) {
+    closeMenuCard();
+  }
+});
+</script>
+<script>
+(function () {
+  var LEAF_WAIT = 500;   // empty leaf stays alone this long (ms)
+  var STEP      = 160;   // gap between each dish appearing (ms)
+  var HOLD      = 700;   // pause on the full leaf before the website opens (ms)
+
+  var loader = document.getElementById('skLoader');
+  if (!loader) return;
+  var root = document.documentElement, finished = false, wobble = null;
+
+  /* lock the page underneath so nobody can skip */
+  var locked = [];
+  Array.prototype.forEach.call(document.body.children, function (n) {
+    if (n !== loader && n.tagName !== 'SCRIPT') { n.inert = true; locked.push(n); }
+  });
+  function openSite() {
+    if (finished) return; finished = true;
+    loader.classList.add('done');
+    root.classList.remove('sk-lock');
+    locked.forEach(function (n) { n.inert = false; });
+    setTimeout(function () { clearInterval(wobble); loader.remove(); }, 700);
+  }
+  function whenReady() {
+    if (document.readyState === 'complete') openSite();
+    else { window.addEventListener('load', openSite); setTimeout(openSite, 6000); }
+  }
+  setTimeout(openSite, 30000); // safety net only
+
+  /* crumpled-paper wobble: the paper texture changes ~7 times a second */
+  var turb = document.getElementById('sklTurb'), seed = 1;
+  if (turb && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+    wobble = setInterval(function () { seed = seed % 8 + 1; turb.setAttribute('seed', seed); }, 150);
+  }
+
+  /* wait for the pictures and the Tamil font first, so the start is clean */
+  var imgs = Array.prototype.slice.call(loader.querySelectorAll('img'));
+  var dishes = Array.prototype.slice.call(loader.querySelectorAll('.skl-dish'));
+  var pending = imgs.length + 1, failed = false, started = false;
+  function oneDone(ok) { if (!ok) failed = true; if (--pending === 0) begin(); }
+  imgs.forEach(function (im) {
+    if (im.complete) oneDone(im.naturalWidth > 0);
+    else { im.addEventListener('load', function () { oneDone(true); }); im.addEventListener('error', function () { oneDone(false); }); }
+  });
+  var fontDone = false;
+  function fontOk() { if (fontDone) return; fontDone = true; oneDone(true); }
+  if (document.fonts && document.fonts.load) { document.fonts.load('800 32px "Noto Serif Tamil"', 'காரைக்குடி').then(fontOk, fontOk); setTimeout(fontOk, 2500); }
+  else fontOk();
+  setTimeout(begin, 8000);
+
+  function begin() {
+    if (started) return; started = true;
+    if (failed) { whenReady(); return; }  // pictures missing: just open the site
+    var i = 0;
+    function serve() {
+      if (i < dishes.length) { dishes[i++].classList.add('on'); setTimeout(serve, STEP); }  // jump cut: appears instantly
+      else setTimeout(whenReady, HOLD);
+    }
+    setTimeout(serve, LEAF_WAIT);
+  }
+})();
+</script>
+
+<!-- ===== CLOUD KITCHEN POPUP ===== -->
+<div id="ckScreen" class="ck-screen" role="dialog" aria-modal="true" aria-labelledby="ckTitle" aria-hidden="true">
+  <div class="ck-card" id="ckCard" tabindex="-1">
+    <div class="ck-top">
+      <span class="brand-lockup"><img class="bn-title" src="01_main_title_sasi_kadai.png" alt="Sasi Kadai" width="1100" height="194"><img class="bn-sub" src="02_subtitle_chettinad_special.png" alt="Chettinadu Special" width="664" height="73"></span>
+      <div class="ck-actions">
+        <a class="ck-pill top" href="tel:+919345746676">Call 93457 46676</a>
+        <button class="ck-close" type="button" onclick="closeCloudKitchen()" aria-label="Close cloud kitchen">&times;</button>
+      </div>
+    </div>
+    <div class="ck-body">
+      <h2 id="ckTitle">Pick a Brand</h2>
+      <div class="ck-rows">
+      <div class="ck-row first" style="--r:0">
+        <button class="ck-tile" type="button" data-brand-index="0" style="--c1:#f4b927;--c2:#b97d0c">
+          <span class="ck-art"><span class="ck-mono" aria-hidden="true">KKM</span><img src="kitchens/karaikudi-karpagam-mess.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="ck-name">Karaikudi Karpagam Mess</span>
+        </button>
+      </div>
+      <div class="ck-row" style="--r:1">
+        <button class="ck-tile" type="button" data-brand-index="1" style="--c1:#d63a22;--c2:#8c1c10">
+          <span class="ck-art"><span class="ck-mono" aria-hidden="true">CS</span><img src="kitchens/chop-n-stix.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="ck-name">Chop &#39;N&#39; Stix</span>
+        </button>
+        <button class="ck-tile" type="button" data-brand-index="2" style="--c1:#ee8a24;--c2:#b0500b">
+          <span class="ck-art"><span class="ck-mono" aria-hidden="true">NH</span><img src="kitchens/noodle-hut.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="ck-name">Noodle Hut</span>
+        </button>
+        <button class="ck-tile" type="button" data-brand-index="3" style="--c1:#23783f;--c2:#124626">
+          <span class="ck-art"><span class="ck-mono" aria-hidden="true">555</span><img src="kitchens/555-star-biryani.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="ck-name">555 Star Biryani</span>
+        </button>
+      </div>
+      <div class="ck-row" style="--r:2">
+        <button class="ck-tile" type="button" data-brand-index="4" style="--c1:#1f8585;--c2:#0f4f55">
+          <span class="ck-art"><span class="ck-mono" aria-hidden="true">TP</span><img src="kitchens/tamilan-parotta.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="ck-name">Tamilan Parotta</span>
+        </button>
+        <button class="ck-tile" type="button" data-brand-index="5" style="--c1:#3366e0;--c2:#1b3c96">
+          <span class="ck-art"><span class="ck-mono" aria-hidden="true">AK</span><img src="kitchens/atillas-kitchen.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="ck-name">Atillas Kitchen</span>
+        </button>
+        <button class="ck-tile" type="button" data-brand-index="6" style="--c1:#8a46c0;--c2:#552280">
+          <span class="ck-art"><span class="ck-mono" aria-hidden="true">MP</span><img src="kitchens/madurai-pandiyas-kitchen.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="ck-name">Madurai Pandiya&#39;s Kitchen</span>
+        </button>
+        <button class="ck-tile" type="button" data-brand-index="7" style="--c1:#d0397a;--c2:#8a1c4d">
+          <span class="ck-art"><span class="ck-mono" aria-hidden="true">AP</span><img src="kitchens/amman-parotta-kadai.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="ck-name">Amman Parotta Kadai</span>
+        </button>
+      </div>
+      </div>
+      <a class="ck-pill bottom" href="tel:+919345746676">Call 93457 46676</a>
+    </div>
+    <div class="ck-app-screen" id="ckAppScreen" aria-hidden="true">
+      <div class="ck-app-box" role="group" aria-labelledby="ckAppTitle">
+        <p class="ck-app-kicker">Sasi Kadai · Cloud Kitchen</p>
+        <h3 id="ckAppTitle">Choose an app to order on</h3>
+        <p class="ck-app-brand" id="ckAppBrand">Select your preferred delivery app</p>
+        <div class="ck-app-options">
+          <a class="ck-app-option" id="ckSwiggyLink" href="#" target="_blank" rel="noopener" aria-label="Proceed to Swiggy"><img src="swiggy-logo.png" alt="Swiggy"><span>SWIGGY</span></a>
+          <a class="ck-app-option" id="ckZomatoLink" href="#" target="_blank" rel="noopener" aria-label="Proceed to Zomato"><img src="zomato-logo.png" alt="Zomato"><span>ZOMATO</span></a>
+        </div>
+        <button class="ck-app-back" type="button" id="ckAppBack">← Back to brands</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var screen = document.getElementById('ckScreen'), card = document.getElementById('ckCard'), opener = null;
+  var appScreen = document.getElementById('ckAppScreen');
+  var brandButtons = screen.querySelectorAll('.ck-tile[data-brand-index]');
+  var brandNames = ["Karaikudi Karpagam Mess", "Chop ’N’ Stix", "Noodle Hut", "555 Star Biryani", "Tamilan Parotta", "Atillas Kitchen", "Madurai Pandiya’s Kitchen", "Amman Parotta Kadai"];
+  var swiggyLink = document.getElementById('ckSwiggyLink');
+  var zomatoLink = document.getElementById('ckZomatoLink');
+  var brandOrders = [
+    {swiggy:'https://www.swiggy.com/menu/1470701?source=sharing', zomato:'https://zomato.onelink.me/xqzv/v9vaqke6'},
+    {swiggy:'https://www.swiggy.com/menu/141927?source=sharing', zomato:'https://zomato.onelink.me/xqzv/gblfiqvw'},
+    {swiggy:'https://www.swiggy.com/menu/371853?source=sharing', zomato:'https://zomato.onelink.me/xqzv/ycdxg63j'},
+    {swiggy:'https://www.swiggy.com/menu/1409367?source=sharing', zomato:'https://zomato.onelink.me/xqzv/ln3d6jh5'},
+    {swiggy:'https://www.swiggy.com/menu/762492?source=sharing', zomato:'https://zomato.onelink.me/xqzv/n8topc6h'},
+    {swiggy:'https://www.swiggy.com/menu/965206?source=sharing', zomato:'https://zomato.onelink.me/xqzv/k4hywc2f'},
+    {swiggy:'https://www.swiggy.com/menu/1089155?source=sharing', zomato:'https://zomato.onelink.me/xqzv/r7zpneea'},
+    {swiggy:null, zomato:'https://zomato.onelink.me/xqzv/0uhvczs5'}
+  ];
+  brandButtons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      var index = Number(button.getAttribute('data-brand-index'));
+      var name = brandNames[index] || 'Sasi Kadai';
+      var order = brandOrders[index] || {};
+      document.getElementById('ckAppBrand').textContent = name;
+      if (order.swiggy) {
+        swiggyLink.href = order.swiggy;
+        swiggyLink.style.display = '';
+        swiggyLink.removeAttribute('aria-disabled');
+      } else {
+        swiggyLink.removeAttribute('href');
+        swiggyLink.style.display = 'none';
+        swiggyLink.setAttribute('aria-disabled','true');
+      }
+      if (order.zomato) {
+        zomatoLink.href = order.zomato;
+        zomatoLink.style.display = '';
+        zomatoLink.removeAttribute('aria-disabled');
+      } else {
+        zomatoLink.removeAttribute('href');
+        zomatoLink.style.display = 'none';
+        zomatoLink.setAttribute('aria-disabled','true');
+      }
+      appScreen.classList.add('open');
+      appScreen.setAttribute('aria-hidden', 'false');
+    });
+  });
+  document.getElementById('ckAppBack').addEventListener('click', function () {
+    appScreen.classList.remove('open');
+    appScreen.setAttribute('aria-hidden', 'true');
+  });
+  window.openCloudKitchen = function (e) {
+    if (e) e.preventDefault();
+    opener = document.activeElement;
+    appScreen.classList.remove('open');
+    appScreen.setAttribute('aria-hidden', 'true');
+    screen.classList.add('open');
+    screen.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    setTimeout(function () { card.focus({preventScroll: true}); }, 50);
+  };
+  window.closeCloudKitchen = function () {
+    screen.classList.remove('open');
+    appScreen.classList.remove('open');
+    appScreen.setAttribute('aria-hidden', 'true');
+    screen.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (opener && opener.focus) opener.focus();
+  };
+  screen.addEventListener('click', function (e) { if (e.target === screen) closeCloudKitchen(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && screen.classList.contains('open')) closeCloudKitchen();
+  });
+})();
+</script>
+
+</body>
+</html>

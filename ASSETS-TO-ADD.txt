@@ -1,0 +1,28 @@
+SASI KADAI - files to put next to index.html (same names as before)
+
+INCLUDED IN THIS ZIP
+  index.html                          all CSS + JS inside
+  01_main_title_sasi_kadai.png        name in the header, footer and popup
+  02_subtitle_chettinad_special.png   subtitle under the name
+  sasi-logo.png                       man + food truck logo inside the hero circle
+
+YOUR EXISTING FILES (copy from your old project, same names)
+  sasi2.jpeg
+  karidosa.jpg, kothuporatta.jpg, sides.jpg
+  Nattu Kozhi Masala.jpg
+  Indian masala omelette recipe.jpg
+  Egg Paneer stuffed Veechu Parotta.jpg
+  swiggy-logo.png, zomato-logo.png
+  menu2.jpg, menucard.jpeg, menu-page-1.jpg, menu-page-2.jpg
+  loader/00-leaf.webp ... loader/10-fry.webp   (the 11 loading-screen images)
+
+CLOUD KITCHEN POPUP - square pictures, 400x400 or bigger, in the kitchens/ folder
+  kitchens/karaikudi-karpagam-mess.jpg
+  kitchens/chop-n-stix.jpg
+  kitchens/noodle-hut.jpg
+  kitchens/555-star-biryani.jpg
+  kitchens/tamilan-parotta.jpg
+  kitchens/atillas-kitchen.jpg
+  kitchens/madurai-pandiyas-kitchen.jpg
+  kitchens/amman-parotta-kadai.jpg
+Until a picture is added, that tile shows a coloured box with the brand initials.
